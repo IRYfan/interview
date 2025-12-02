@@ -7,11 +7,11 @@
 		<artifactId>spring-boot-starter-parent</artifactId>
 		<version>4.0.0</version>
 	</parent>
-	<groupId>com.example.genesys</groupId>
+	<groupId>com.example.weatherapi</groupId>
 	<artifactId>interview</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>interview</name>
-	<description>Demo project for Spring Boot</description>
+	<description>Weather Sensor Data REST API</description>
 	<url/>
 	<licenses>
 		<license/>
