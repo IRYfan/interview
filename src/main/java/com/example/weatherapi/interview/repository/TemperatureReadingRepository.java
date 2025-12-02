@@ -7,11 +7,9 @@ import org.springframework.data.repository.query.Param;
 
 import java.math.BigDecimal;
 import java.time.Instant;
-import java.util.List;
 import java.util.UUID;
 
 public interface TemperatureReadingRepository extends JpaRepository<TemperatureReading, Long> {
-    List<TemperatureReading> findBySensor_IdOrderByRecordedAtDesc(UUID sensorId);
 
     @Query("SELECT AVG(t.value) FROM TemperatureReading t WHERE t.recordedAt >= :from AND t.recordedAt <= :to")
     BigDecimal avgValueBetween(@Param("from") Instant from, @Param("to") Instant to);
